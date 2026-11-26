@@ -1,0 +1,51 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> test
+> npm test --prefix backend
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm.
+
+> career-compass-api@1.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ health explicitly reports setup state (46.264508ms)
+✔ protected API denies unauthenticated requests (14.158142ms)
+✔ unknown endpoint is a real 404 (2.64528ms)
+✔ malformed JSON does not crash API (23.97265ms)
+✔ role middleware denies student and counsellor access to administrator actions (0.539178ms)
+▶ PostgreSQL schema, RLS isolation, invitations, revocation and trusted writes
+  ✔ signup metadata cannot create an administrator (5.128479ms)
+  ✔ student sees own profile only (10.386295ms)
+  ✔ student cannot promote self or change weights (9.893425ms)
+  ✔ uninvited counsellor cannot read student (4.163608ms)
+  ✔ student can grant access to valid counsellor (13.089406ms)
+  ✔ assessment resume and ownership restrictions (13.947001ms)
+  ✔ counsellor notes require matching shared assessment (7.467775ms)
+  ✔ revocation immediately removes subsequent reads and writes (9.637004ms)
+  ✔ client cannot insert fabricated recommendation runs (6.347523ms)
+  ✔ server submission is atomic and idempotent (12.840144ms)
+  ✔ admin updates weights with audit trail; log cannot be rewritten (10.621351ms)
+  ✔ profile RPC saves normalised skills and interests atomically (18.053423ms)
+  ✔ admin career RPC persists relations, archive and audit (21.150937ms)
+  ✔ private roadmaps and reports remain read-only to other students (24.231462ms)
+  ✔ inactive student cannot access private records (6.862012ms)
+✔ PostgreSQL schema, RLS isolation, invitations, revocation and trusted writes (3488.347957ms)
+✔ cosine normal, orthogonal and zero vectors (1.825411ms)
+✔ reject invalid dimensions and invalid features (0.348629ms)
+✔ worked rule example and essential-skill penalty (0.323929ms)
+✔ low proficiency remains a gap but is not penalised as absent (0.366082ms)
+✔ scores clamp to 0..100 (0.516581ms)
+✔ deterministic ranking and stable tie-break (16.452623ms)
+✔ changing weights changes future scores without mutating existing run (0.716253ms)
+✔ aligned feature order is independent of skill insertion order (0.800633ms)
+✔ weights must sum to one (2.265832ms)
+✔ same academic field differs only by whitespace/case (0.320745ms)
+✔ validation rejects role escalation, nonfinite values and unsupported fields (6.220599ms)
+ℹ tests 32
+ℹ suites 0
+ℹ pass 32
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4008.531932
